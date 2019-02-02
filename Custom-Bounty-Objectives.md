@@ -43,4 +43,4 @@ Optional keys:
 * `stages` - If you are using GameStages, this is a list of stages that are required for this bounty objective to start showing up in bounties on bounty boards. 
 * `nbt_data` - This determines any additional NBT data that needs to be present on the required bounty objective item. If any quotation marks are present in this data, you must escape them by putting a '\' before each quotation mark. 
   * Note: This applies to Item objectives only!
-  * Note: If there is no NBT data associated with this objective, do not include this key at all or leave it empty. 
+  * Note: If there is no NBT data associated with this objective, do not include this key at all. 
