@@ -1,5 +1,6 @@
 Customizing bounty objectives is quite easy. All you need to do it edit `config/bountiful/bounties.json`.
 
+### A Typical Entry
 Here is an example of a typical entry:
 ```json
 {
@@ -22,7 +23,7 @@ Here is a description of each key:
 * `amount` - The minimum and maximum amount of this item that will be requested in the bounty
 * `unitWorth` - The amount of "worth" that a single one of this objective will be worth. This value will be used to find suitable rewards that match the combined worth of the objectives.
 * `weight` - This is an arbitrary number that determines how often, relatively, this bounty objective will be picked compared to another. Objectives with higher weights will be picked more often.
-
+### Optional Keys
 There are a couple of optional keys as well, which can be used to further define functionality of your bounties (NOTE: **v2.2+**!)
 Example: 
 ```json
