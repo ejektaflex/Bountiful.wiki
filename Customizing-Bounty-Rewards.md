@@ -16,7 +16,7 @@ Here is a description of each key:
 * `unitWorth` - The total "worth" of a single one of this item. Used for finding appropriate rewards for a given bounty.
 * `weight` - This is an arbitrary number that determines how often, relatively, this reward will be picked compared to another. Rewards with higher weights will be picked more often.
 
-Optional keys:
+Optional keys (NOTE: **v2.2+**!):
 * `stages` - If you are using GameStages, this is a list of stages that are required for this reward to start showing up in bounties on bounty boards. 
 * `nbt_data` - This determines any additional NBT data that is present on the reward item. If any quotation marks are present in this data, you must escape them by putting a '\' before each quotation mark. 
   * Note: If there is no NBT data associated with this objective, do not include this key at all. 
