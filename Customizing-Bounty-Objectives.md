@@ -1,4 +1,4 @@
-Customizing bounty objectives is quite easy. All you need to do it edit `config/bountiful/bounties.json`.
+Customizing bounty objectives is quite easy. All you need to do is edit `config/bountiful/bounties.json`.
 
 ### A Typical Entry
 Here is an example of a typical entry:
