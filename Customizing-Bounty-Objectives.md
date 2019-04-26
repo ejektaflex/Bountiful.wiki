@@ -18,7 +18,7 @@ Here is a description of each key:
   * For items, use `modid:itemid`. If it contains metadata, use `modid:itemid:meta`
     * Examples: `minecraft:iron_axe`, `minecraft:stick`
   * For entities, use `entity:modid:entityid`.
-    * Examples: `minecraft:sheep`, `minecraft:skeleton`, `minecraft:villager_golem`
+    * Examples: `entity:minecraft:sheep`, `entity:minecraft:skeleton`, `entity:minecraft:villager_golem`
     * Use `/bo entities` for a list of all entities and their registry ID.
 * `amount` - The minimum and maximum amount of this item that will be requested in the bounty
 * `unitWorth` - The amount of "worth" that a single one of this objective will be worth. This value will be used to find suitable rewards that match the combined worth of the objectives.
