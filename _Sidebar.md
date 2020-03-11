@@ -1,5 +1,5 @@
 [1.14 Configuration]()
-* Commands  
+* [Commands](1.14-Commands)  
 ***
 
 [1.12 Configuration](1.12-Home)
