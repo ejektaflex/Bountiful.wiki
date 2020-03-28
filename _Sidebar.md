@@ -1,6 +1,6 @@
 [1.14 Configuration]()
-* [Commands](1.14+_Commands)  
-* [Data Packs](1.14+_Data-Packs)
+* [Commands](1.14+ Commands)  
+* [Data Packs](1.14+ Data-Packs)
 
 ***
 
