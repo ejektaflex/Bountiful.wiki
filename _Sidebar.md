@@ -1,11 +1,11 @@
 [1.14 Configuration]()
-* [Commands](1.14+_Commands.md)  
-* [Data Packs](1.14+_Data-Packs.md)
+* [Commands](1.14+_Commands)  
+* [Data Packs](1.14+_Data-Packs)
 
 ***
 
-[1.12 Configuration](1.12-Home.md)
-* [Commands](1.12-Bountiful-Commands.md)  
-* [Customizing Bounties](1.12-Customizing-Bounties.md)  
-  * [Bounty Objectives](1.12-Customizing-Bounty-Objectives.md)  
-  * [Bounty Rewards](1.12-Customizing-Bounty-Rewards.md)  
+[1.12 Configuration](1.12-Home)
+* [Commands](1.12-Bountiful-Commands)  
+* [Customizing Bounties](1.12-Customizing-Bounties)  
+  * [Bounty Objectives](1.12-Customizing-Bounty-Objectives)  
+  * [Bounty Rewards](1.12-Customizing-Bounty-Rewards)  
