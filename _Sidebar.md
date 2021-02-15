@@ -1,4 +1,4 @@
-[1.14 Configuration]()
+[1.14+ Configuration]()
 * [Commands](1.14+%20Commands)  
 * [Data Packs](1.14+%20Data-Packs)
 
